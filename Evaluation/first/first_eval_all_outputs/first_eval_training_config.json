@@ -1,0 +1,27 @@
+{
+  "base_model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "SEED": 42,
+  "SFT": {
+    "adapter": "model-v2",
+    "trained_on": "train[:5000]",
+    "lora_alpha": 32,
+    "lora_dropout": 0.05,
+    "lora_r": 16
+  },
+  "DPO": {
+    "adapter": "dpo-model-v2",
+    "reference_policy": "the SFT model itself (adapter disabled)",
+    "LORA_R": 16,
+    "BETA": 0.1,
+    "LR": 5e-06,
+    "EPOCHS": 1,
+    "ALPHA_sft_regularizer": 2.0,
+    "SFT_GUARD": 1.4,
+    "MAX_LENGTH": 1536,
+    "MAX_NEW_TOKENS_train": 1024,
+    "BATCH": 1,
+    "ACCUM": 8,
+    "N_PAIRS": 1500,
+    "note": "chosen=gold line, rejected=SFT model's own wrong output"
+  }
+}

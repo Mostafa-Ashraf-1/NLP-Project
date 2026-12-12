@@ -1,0 +1,5 @@
+System,DER% (with case-ending),WER% (with case-ending),SER% (with case-ending),DER% (word-internal only),StrictValid%,n_valid
+Baseline 0 (undiacritized input),82.47,99.55,100.0,83.47,100.0,1000
+"Zero-shot (base Qwen, no adapter)",79.9,97.7,100.0,80.73,99.7,997
+SFT,19.1,37.3,97.29,19.51,99.8,998
+DPO (SFT + DPO adapter),19.26,37.69,98.0,19.78,100.0,1000

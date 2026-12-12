@@ -1,0 +1,10 @@
+{
+  "SEED": 42,
+  "python": "3.13.16",
+  "torch": "2.14.1+cu130",
+  "transformers": "5.27.0",
+  "peft": "0.22.0",
+  "device": "cuda",
+  "gpu_name": "Tesla T4",
+  "base_model": "Qwen/Qwen2.5-1.5B-Instruct"
+}

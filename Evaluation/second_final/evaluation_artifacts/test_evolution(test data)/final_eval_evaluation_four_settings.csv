@@ -1,0 +1,13 @@
+model,setting,DER%,WER%,SER%
+Zero-shot,"with case-ending, incl. no-diacritic",80.36,98.21,99.9
+Zero-shot,"without case-ending, incl. no-diacritic",81.25,97.26,99.8
+Zero-shot,"with case-ending, excl. no-diacritic",97.62,98.12,99.9
+Zero-shot,"without case-ending, excl. no-diacritic",97.54,97.18,99.8
+SFT,"with case-ending, incl. no-diacritic",8.32,17.01,86.1
+SFT,"without case-ending, incl. no-diacritic",8.24,13.7,81.4
+SFT,"with case-ending, excl. no-diacritic",9.83,16.66,85.6
+SFT,"without case-ending, excl. no-diacritic",9.64,13.49,80.6
+DPO,"with case-ending, incl. no-diacritic",8.83,17.97,85.5
+DPO,"without case-ending, incl. no-diacritic",8.89,14.74,82.5
+DPO,"with case-ending, excl. no-diacritic",10.45,17.61,85.1
+DPO,"without case-ending, excl. no-diacritic",10.43,14.54,82.0

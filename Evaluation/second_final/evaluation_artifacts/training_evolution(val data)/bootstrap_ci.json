@@ -1,0 +1,16 @@
+{
+  "n_rows": 1000,
+  "n_boot": 2000,
+  "DER_gap_SFT_minus_DPO_mean": -0.3905977418958649,
+  "DER_gap_95CI": [
+    -0.5752774150565322,
+    -0.17080448686608823
+  ],
+  "DER_gap_significant": true,
+  "WER_gap_SFT_minus_DPO_mean": 0.003350000000000065,
+  "WER_gap_95CI": [
+    -0.5,
+    0.5
+  ],
+  "WER_gap_significant": false
+}

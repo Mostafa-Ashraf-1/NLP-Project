@@ -1,0 +1,5 @@
+,rows,DER,WER,BaseLettersPreserved%,StrictValid%,StrictDER(valid rows),NeverStopped(looping)
+Baseline 0,1000.0,82.18,99.47,100.0,100.0,82.18,0.0
+Zero-shot,1000.0,87.87,227.63,13.8,19.4,82.4,106.0
+SFT,1000.0,9.14,17.42,68.9,77.0,4.91,35.0
+DPO,1000.0,9.67,18.38,68.6,76.3,5.36,36.0

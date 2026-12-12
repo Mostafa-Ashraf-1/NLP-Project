@@ -1,0 +1,5 @@
+{
+  "teammate_numbers_split": "validation (EVAL_N=200 rows from val_df, per dpo-training-comparison_final.ipynb Cell 2/Cell 10)",
+  "this_notebook_split": "test (test_df, loaded in Cell 7)",
+  "why_it_matters": "The two sets of numbers are NOT directly comparable row-for-row: the teammate's historical SFT-vs-DPO numbers were measured on the validation split during/after training, while every number in Part 4/Part 9 of this notebook is measured on the held-out test split, using the official helpers/diacritization_stat.py benchmark. Both are reported here, side by side, so the trend (does DPO help or hurt vs SFT) can be sanity-checked across splits, but only the test-set numbers in this notebook should be quoted as this project's final reported results."
+}

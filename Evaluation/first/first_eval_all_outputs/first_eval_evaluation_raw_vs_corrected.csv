@@ -1,0 +1,7 @@
+model,DER%,WER%,SER%,StrictValid%,n_valid
+Zero-shot (raw),81.92,99.42,100.0,18.5,185
+Zero-shot (+alignment),79.9,97.7,100.0,99.7,997
+SFT (raw),11.98,27.18,89.8,25.5,255
+SFT (+alignment),19.1,37.3,97.29,99.8,998
+DPO (raw),12.05,28.01,91.6,23.8,238
+DPO (+alignment),19.26,37.69,98.0,100.0,1000

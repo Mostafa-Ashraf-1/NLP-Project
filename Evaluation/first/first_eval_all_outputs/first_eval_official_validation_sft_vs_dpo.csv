@@ -1,0 +1,5 @@
+System,DER%,WER%,SER%,StrictValid%,n_valid
+Baseline 0 (undiacritized input),82.52,99.7,100.0,100.0,200
+Zero-shot,82.75,99.81,100.0,25.5,51
+SFT,14.53,32.81,98.08,26.0,52
+DPO,13.53,32.85,98.0,25.0,50
