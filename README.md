@@ -16,5 +16,5 @@ https://github.com/AliOsm/arabic-text-diacritization/blob/master/helpers/diacrit
 ### DER & WER (Benchmark) notebook:
 https://www.kaggle.com/code/mostafaashrafdev/der-wer
 
-## GPU
+## GUI
 https://www.kaggle.com/code/yousefaldemerdash/projgpu
