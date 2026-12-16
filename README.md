@@ -17,4 +17,4 @@ https://github.com/AliOsm/arabic-text-diacritization/blob/master/helpers/diacrit
 https://www.kaggle.com/code/mostafaashrafdev/der-wer
 
 ## GUI
-https://www.kaggle.com/code/yousefaldemerdash/projgpu
+https://www.kaggle.com/code/mostafaashrafdev/projectgui
