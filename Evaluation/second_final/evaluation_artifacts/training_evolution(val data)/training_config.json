@@ -2,11 +2,12 @@
   "base_model": "Qwen/Qwen2.5-1.5B-Instruct",
   "SEED": 42,
   "SFT": {
-    "adapter": "model-v2",
-    "trained_on": "train[:5000]",
+    "adapter": "model-v2 (Kaggle slug; contains v3 run weights)",
+    "trained_on": "train[:20000]",
     "lora_alpha": 32,
-    "lora_dropout": 0.05,
-    "lora_r": 16
+    "lora_dropout": 0,
+    "lora_r": 16,
+    "target_modules": ["q_proj", "k_proj", "v_proj", "o_proj"]
   },
   "DPO": {
     "adapter": "dpo-model-v2",
