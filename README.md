@@ -113,7 +113,7 @@ Each member's individual error analysis, one real error each with the row it com
 - Per-member error analyses: [`reports/Individual_Error_Analyses.docx`](reports/Individual_Error_Analyses.docx).
 - Tokenizer and sequence-length report: [`reports/tokenization_sequence_length_report.pdf`](reports/tokenization_sequence_length_report.pdf).
 - GUI demo on Kaggle: https://www.kaggle.com/code/mostafaashrafdev/projectgui (code: `gui.ipynb`).
-- Official DER/WER notebook on Kaggle: https://www.kaggle.com/code/mostafaashrafdev/der-wer.
+- Official DER/WER notebook: https://github.com/AliOsm/arabic-text-diacritization/blob/master/helpers/diacritization_stat.py.
 
 ## Licence
 
